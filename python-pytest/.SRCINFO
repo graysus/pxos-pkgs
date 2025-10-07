@@ -1,0 +1,35 @@
+pkgbase = python-pytest
+	pkgdesc = Simple powerful testing with Python
+	pkgver = 8.4.2
+	pkgrel = 1
+	epoch = 1
+	url = https://docs.pytest.org
+	arch = any
+	license = MIT
+	checkdepends = python-argcomplete
+	checkdepends = python-attrs
+	checkdepends = python-hypothesis
+	checkdepends = python-requests
+	checkdepends = python-xmlschema
+	checkdepends = lsof
+	checkdepends = python-decorator
+	checkdepends = python-docutils
+	checkdepends = python-jinja
+	checkdepends = python-numpy
+	checkdepends = python-pexpect
+	checkdepends = python-pytest-xdist
+	checkdepends = python-twisted
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-setuptools-scm
+	makedepends = python-wheel
+	depends = python-iniconfig
+	depends = python-packaging
+	depends = python-pluggy
+	depends = python-pygments
+	source = git+https://github.com/pytest-dev/pytest.git#tag=8.4.2
+	b2sums = 3de71c5f814c730ba01a30d36aa7275a201e6a19a9482c8026d3d4ab34bfd6e743b289208e2448fd1c6ae747dede8c6e35793a460606a3847f5f81ca06d7f71d
+
+pkgname = python-pytest

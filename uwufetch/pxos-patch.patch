@@ -1,0 +1,24 @@
+diff --git a/res/ascii/parallax.txt b/res/ascii/parallax.txt
+new file mode 100644
+index 0000000..fe5689c
+--- /dev/null
++++ b/res/ascii/parallax.txt
+@@ -0,0 +1,6 @@
++   {WHITE}||         {WHITE}||
++   {WHITE}||         {WHITE}||
++   {WHITE}||  {GREEN}/^#^\  {WHITE}||
++   {WHITE}||  {GREEN}#>w<#  {WHITE}||
++   {WHITE}||{GREEN}-__7^^   {WHITE}||
++   {WHITE}||         {WHITE}||
+diff --git a/uwufetch.c b/uwufetch.c
+index cb10909..9b40afb 100644
+--- a/uwufetch.c
++++ b/uwufetch.c
+@@ -263,6 +263,7 @@ void uwu_name(struct info* user_info) {
+ 	else STRING_TO_UWU("amogos", "AmogOwOS");
+ 	else STRING_TO_UWU("android", "Nyandroid");
+ 	else STRING_TO_UWU("arch", "Nyarch Linuwu");
++	else STRING_TO_UWU("parallax", "Parawwax OWOS");
+ 	else STRING_TO_UWU("arcolinux", "ArcOwO Linuwu");
+ 	else STRING_TO_UWU("artix", "Nyartix Linuwu");
+ 	else STRING_TO_UWU("debian", "Debinyan");

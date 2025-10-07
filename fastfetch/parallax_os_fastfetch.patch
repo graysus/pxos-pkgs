@@ -1,0 +1,65 @@
+diff --git a/src/logo/ascii/parallaxos.txt b/src/logo/ascii/parallaxos.txt
+new file mode 100644
+index 00000000..a55d7f5e
+--- /dev/null
++++ b/src/logo/ascii/parallaxos.txt
+@@ -0,0 +1,15 @@
++
++
++    $2a@@w                        $2g@@s
++    $2$$@@$$                        $2$$@@$$
++    $2$$@@$$                        $2$$@@$$
++    $2$$@@$$                        $2$$@@$$
++    $2$$@@$$ $1       _yggggy_        $2$$@@$$
++    $2$$@@$$ $1      g@@@@@@@@g       $2$$@@$$
++    $2$$@@$$ $1     4@@@@@@@@@@L      $2$$@@$$
++    $2$$@@$$ $1      @@@@@@@@@@       $2$$@@$$
++    $2$$@@$$ $1       ~=R@@RF~        $2$$@@$$
++    $2$$@@$$                        $2$$@@$$
++    $2$$@@$$                        $2$$@@$$
++    $2$$@@$$                        $2$$@@$$
++    $24@@F                        $24@@F
+\ No newline at end of file
+diff --git a/src/logo/ascii/parallaxos_small.txt b/src/logo/ascii/parallaxos_small.txt
+new file mode 100644
+index 00000000..ffda6a7c
+--- /dev/null
++++ b/src/logo/ascii/parallaxos_small.txt
+@@ -0,0 +1,6 @@
++$2||         $2||
++$2||   $1___   $2||
++$2||  $1/###\  $2||
++$2||  $1\###/  $2||
++$2||         $2||
++$2||         $2||
+\ No newline at end of file
+diff --git a/src/logo/builtin.c b/src/logo/builtin.c
+index 29f05400..73b8bbd6 100644
+--- a/src/logo/builtin.c
++++ b/src/logo/builtin.c
+@@ -3718,6 +3718,25 @@ static const FFlogo O[] = {
+ };
+ 
+ static const FFlogo P[] = {
++    // Parallax OS
++    {
++        .names = {"Parallax"},
++        .lines = FASTFETCH_DATATEXT_LOGO_PARALLAXOS,
++        .colors = {
++            FF_COLOR_FG_LIGHT_GREEN,
++            FF_COLOR_FG_WHITE,
++        },
++    },
++    // Parallax OS small
++    {
++        .names = {"Parallax_small"},
++        .lines = FASTFETCH_DATATEXT_LOGO_PARALLAXOS_SMALL,
++        .type = FF_LOGO_LINE_TYPE_SMALL_BIT,
++        .colors = {
++            FF_COLOR_FG_LIGHT_GREEN,
++            FF_COLOR_FG_WHITE,
++        },
++    },
+     // PacBSD
+     {
+         .names = {"PacBSD"},

@@ -1,0 +1,43 @@
+# Maintainer: GrayH <pjbbirdie@gmail.com>
+pkgname=pxos
+pkgver=0.02
+pkgrel=0
+epoch=
+pkgdesc="Parallax OS CLI utility"
+arch=(x86_64)
+url="https://github.com/graysus/parallax-pxos-cli"
+license=('GPL')
+groups=()
+depends=()
+makedepends=(tar curl e2fsprogs)
+checkdepends=()
+optdepends=()
+provides=()
+conflicts=()
+replaces=()
+backup=()
+options=()
+install=
+changelog=
+source=("pxos-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz")
+noextract=()
+sha256sums=('eaf751f6d1973ff2df129aa9a23ae1ea30ea235ec20bbe1615fce2b6f530ba88')
+validpgpkeys=()
+
+prepare() {
+	cd "parallax-pxos-cli-$pkgver"
+}
+
+build() {
+	cd "parallax-pxos-cli-$pkgver"
+	make
+}
+
+check() {
+	:
+}
+
+package() {
+	cd "parallax-pxos-cli-$pkgver"
+	make DESTDIR="$pkgdir/" install
+}
