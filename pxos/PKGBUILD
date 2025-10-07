@@ -1,6 +1,6 @@
 # Maintainer: GrayH <pjbbirdie@gmail.com>
 pkgname=pxos
-pkgver=0.02
+pkgver=0.03
 pkgrel=0
 epoch=
 pkgdesc="Parallax OS CLI utility"
@@ -21,7 +21,7 @@ install=
 changelog=
 source=("pxos-$pkgver.tar.gz::$url/archive/refs/tags/$pkgver.tar.gz")
 noextract=()
-sha256sums=('eaf751f6d1973ff2df129aa9a23ae1ea30ea235ec20bbe1615fce2b6f530ba88')
+sha256sums=('184636ea11cb418fbbe7aac975c41f2d1b8beead4e0caa314f41a88362bfea76')
 validpgpkeys=()
 
 prepare() {
